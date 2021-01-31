@@ -8,7 +8,7 @@ The `go-state-store` is in an early development stage and will be improved with 
 `go-state-store` provides manipulation and client APIs; both will be presented shortly.
 
 ## Manipulation API
-The manipulation API listens on port 8081 and only accessible from localhost via the URL `http://localhost:8080/value/{key}` where _key_ is the string key for the store.
+The manipulation API listens on port 8081 and only accessible from localhost via the URL `http://localhost:8081/value/{key}` where _key_ is the string key for the store.
 According to the HTTP predicates, the API performs different operations:
 1. `GET` tries to respond with the currently stored value for the _key_. If for the requested key no value is present the HTTP status code `BadRequest` is returned with an explaining error message
 2. `PUT` and `POST` expects the new value for _key_ as a query parameter with the key _value_, response with `BadRequest` if the value is `nil`
